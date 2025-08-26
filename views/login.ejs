@@ -1,0 +1,12 @@
+
+<% const b = `
+<section class="hero">
+  <h1>Entrar</h1>
+  <p>Elige un método de acceso:</p>
+  <div style="display:flex; gap:10px; margin-top:10px">
+    <a class="btn primary" href="/auth/discord">Entrar con Discord</a>
+    <a class="btn" href="/auth/google">Entrar con Google</a>
+  </div>
+</section>
+`; %>
+<%- include("layout", { body: b }) %>

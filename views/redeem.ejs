@@ -1,0 +1,17 @@
+
+<% const b = `
+<section class="hero">
+  <h1>Redimir key</h1>
+  <form action="/redeem" method="post" style="max-width:420px">
+    <input type="hidden" name="_csrf" value="${csrfToken}"/>
+    <input class="input" name="code" placeholder="Ingresa tu key (solo letras)"/>
+    <div style="display:flex; gap:10px; margin-top:10px">
+      <button class="btn primary" type="submit">Agregar a mi cuenta</button>
+      <a class="btn" href="/dashboard">Volver</a>
+    </div>
+    ${error ? `<p class="msg err">${error}</p>` : ""}
+    ${success ? `<p class="msg ok">${success}</p>` : ""}
+  </form>
+</section>
+`; %>
+<%- include("layout", { body: b }) %>

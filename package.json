@@ -1,0 +1,26 @@
+{
+  "name": "bb6_oauth_store",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed:keys": "node seed_keys.js"
+  },
+  "dependencies": {
+    "better-sqlite3": "^9.4.0",
+    "cookie-session": "^2.0.0",
+    "csurf": "^1.11.0",
+    "dotenv": "^16.4.5",
+    "ejs": "^3.1.10",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.1.5",
+    "express-slow-down": "^2.0.3",
+    "helmet": "^7.1.0",
+    "morgan": "^1.10.0",
+    "passport": "^0.7.0",
+    "passport-discord": "^0.1.4",
+    "passport-google-oauth20": "^2.0.0"
+  }
+}

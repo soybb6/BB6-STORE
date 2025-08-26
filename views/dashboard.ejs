@@ -1,0 +1,21 @@
+
+<% const b = `
+<section class="hero">
+  <h1>Hola, ${user?.username || "usuario"} 👋</h1>
+  <p>Claves asociadas a tu cuenta:</p>
+  <ul>
+    ${ownedKeys.length ? ownedKeys.map(k=>`<li><code>${k.code}</code></li>`).join("") : "<li>Sin keys asociadas</li>"}
+  </ul>
+  <div style="display:flex; gap:10px; margin-top:12px">
+    <a class="btn primary" href="/redeem">Redimir key</a>
+    <a class="btn" href="/support">Soporte</a>
+  </div>
+</section>
+<section class="downloads">
+  <h2>Descargas recientes</h2>
+  <ul>
+    ${downloads.length ? downloads.map(d=>`<li>${d.product} — ${d.createdAt}</li>`).join("") : "<li>Sin descargas aún</li>"}
+  </ul>
+</section>
+`; %>
+<%- include("layout", { body: b }) %>

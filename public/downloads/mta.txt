@@ -1,0 +1,1 @@
+Archivo de ejemplo para mta. Reemplázame por tu instalador real.

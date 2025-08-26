@@ -1,0 +1,27 @@
+
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>BB6 👽</title>
+  <link rel="stylesheet" href="/style.css"/>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="alien">👽</span> <a href="/">BB6</a></div>
+  <nav class="actions">
+    <a class="btn ghost" href="<%= supportInvite %>" target="_blank">Support</a>
+    <% if (user) { %>
+      <a class="btn" href="/dashboard">Dashboard</a>
+      <a class="btn" href="/logout">Salir</a>
+    <% } else { %>
+      <a class="btn" href="/login">Entrar</a>
+    <% } %>
+  </nav>
+</header>
+<main class="container">
+  <%- body %>
+</main>
+</body>
+</html>

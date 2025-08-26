@@ -1,0 +1,16 @@
+
+services:
+- type: web
+  name: bb6-oauth-store
+  env: node
+  plan: free
+  buildCommand: npm install
+  startCommand: npm start
+  autoDeploy: true
+  envVars:
+  - key: NODE_ENV
+    value: production
+  disk:
+    name: data
+    mountPath: /data
+    sizeGB: 1
